@@ -41,6 +41,7 @@ All apps by Felix Helleckes with current versions and store links: **[felix-hell
 | **[Dash & Slash](https://dash-and-slash.pages.dev/)** | One-handed action roguelite: drag and release to catapult-dash through enemies, tap to parry. Three zones, three bosses with three phases each, 28 relics and 8 synergies. Graphics and sound are generated in code. [Play it in your browser](https://dash-and-slash-play.pages.dev/). | Flutter, Flame |
 | **[Clickwheel](https://clickwheel-app.pages.dev/)** | Offline music player with a real click wheel that rotates by angle and clicks audibly. No streaming, no ads, no connection. | Flutter |
 | **[World Clock Live](https://worldclocklive.pages.dev/)** | LED world clock as a live desktop wallpaper for Windows and macOS — 24 cities, 7-segment digits, automatic DST, near-zero CPU usage. | Electron |
+| **[ClipCite](https://clipcite-cpq.pages.dev/en/)** | Desktop app for reaction, commentary and explainer creators: paste the link to the original and ClipCite fills in creator, title, platform and date, then burns a complete source credit into your video in your own style. Free version with 3 exports, full version one-time. Windows, macOS and Linux. | Electron |
 | **[Retrogram](https://icq-retrogram.pages.dev/)** | WhatsApp and Telegram in one retro ICQ 5 desktop app — a separate chat window per contact, the classic uh-oh sound, three skins. Free and open source. | Electron |
 
 ---
