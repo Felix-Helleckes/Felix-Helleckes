@@ -35,9 +35,10 @@ All apps by Felix Helleckes with current versions and store links: **[felix-hell
 
 | App | What it is | Stack |
 |---|---|---|
+| **[Brain Jog](https://felix-helleckes.github.io/humanscore/)** | Daily 60-second brain test: reflex, colour vision, timing, estimating and memory, one score out of 1000. Same test for everyone each day, 34 languages. iOS & Android. | Flutter |
 | **[Moto-Log](https://motologbuch.netlify.app/)** | 100% offline service logbook for motorcycles — maintenance entries, service intervals and running costs. No account, no trackers. iOS & Android, five languages. | Flutter |
 | **[Mega Man: Advanced PET](https://mega-man-advanced-pet.vercel.app/)** | Fan-made mobile game: real-time 3×6 grid NetBattles, 200+ battle chips with fusion, co-op boss raids and a pedometer that charges battle fuel while you walk. | Flutter, Supabase |
-| **[Dash & Slash](https://dash-and-slash.pages.dev/)** | One-handed action roguelite: drag and release to catapult-dash through enemies, tap to parry. Three zones, three bosses with three phases each, 28 relics and 8 synergies. Graphics and sound are generated in code. | Flutter, Flame |
+| **[Dash & Slash](https://dash-and-slash.pages.dev/)** | One-handed action roguelite: drag and release to catapult-dash through enemies, tap to parry. Three zones, three bosses with three phases each, 28 relics and 8 synergies. Graphics and sound are generated in code. [Play it in your browser](https://dash-and-slash-play.pages.dev/). | Flutter, Flame |
 | **[Clickwheel](https://clickwheel-app.pages.dev/)** | Offline music player with a real click wheel that rotates by angle and clicks audibly. No streaming, no ads, no connection. | Flutter |
 | **[World Clock Live](https://worldclocklive.pages.dev/)** | LED world clock as a live desktop wallpaper for Windows and macOS — 24 cities, 7-segment digits, automatic DST, near-zero CPU usage. | Electron |
 | **[Retrogram](https://icq-retrogram.pages.dev/)** | WhatsApp and Telegram in one retro ICQ 5 desktop app — a separate chat window per contact, the classic uh-oh sound, three skins. Free and open source. | Electron |
