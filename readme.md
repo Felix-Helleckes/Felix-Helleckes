@@ -36,7 +36,6 @@ All apps by Felix Helleckes with current versions and store links: **[felix-hell
 | App | What it is | Stack |
 |---|---|---|
 | **[Moto-Log](https://motologbuch.netlify.app/)** | 100% offline service logbook for motorcycles — maintenance entries, service intervals and running costs. No account, no trackers. iOS & Android, five languages. | Flutter |
-| **[EU Compliance Suite](https://eu-compliance-suite.fly.dev/)** | Shopify app for three EU consumer-law obligations taking effect in 2026: withdrawal button (Art. 11a CRD), legal-guarantee notice and the GARAN label (Reg. (EU) 2025/1960) — 24 languages, no theme code. | React Router 7, Prisma, Polaris, GraphQL Admin API |
 | **[Mega Man: Advanced PET](https://mega-man-advanced-pet.vercel.app/)** | Fan-made mobile game: real-time 3×6 grid NetBattles, 200+ battle chips with fusion, co-op boss raids and a pedometer that charges battle fuel while you walk. | Flutter, Supabase |
 | **[Dash & Slash](https://dash-and-slash.pages.dev/)** | One-handed action roguelite: drag and release to catapult-dash through enemies, tap to parry. Three zones, three bosses with three phases each, 28 relics and 8 synergies. Graphics and sound are generated in code. | Flutter, Flame |
 | **[Clickwheel](https://clickwheel-app.pages.dev/)** | Offline music player with a real click wheel that rotates by angle and clicks audibly. No streaming, no ads, no connection. | Flutter |
