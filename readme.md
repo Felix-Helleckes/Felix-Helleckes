@@ -8,7 +8,7 @@ Cologne, Germany
 [![Portfolio](https://img.shields.io/badge/Portfolio-felix--helleckes.github.io-0a66c2?style=for-the-badge&logo=github)](https://felix-helleckes.github.io/)
 [![All apps](https://img.shields.io/badge/All%20apps-felix--helleckes.github.io%2Fapps-0a66c2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://felix-helleckes.github.io/apps/?ref=github)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-felix--helleckes-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felix-helleckes/)
-[![CurseForge](https://img.shields.io/badge/CurseForge-11%20WoW%20addons-f16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/felix_helleckes/projects)
+[![CurseForge](https://img.shields.io/badge/CurseForge-16%20WoW%20addons-f16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/felix_helleckes/projects)
 [![App Store](https://img.shields.io/badge/App%20Store-apps-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/de/developer/felix-helleckes/id6786716900)
 [![Google Play](https://img.shields.io/badge/Google%20Play-apps-34a853?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/developer?id=Felix+Helleckes)
 
@@ -52,16 +52,21 @@ Free on [CurseForge](https://www.curseforge.com/members/felix_helleckes/projects
 | Addon | What it does | Game |
 |---|---|---|
 | **[Campfire by Felix](https://www.curseforge.com/wow/addons/campfire-by-felix)** | Opens at every campfire: what your professions can place, reagents, blueprint drops, buff conflicts, one-click placing and a group camp plan | Forever |
-| **[Weekly by Felix](https://www.curseforge.com/wow/addons/weekly-by-felix)** | Raid lockouts, weekly quests, gold and rested XP for all your alts in one table | Forever |
+| **[Weekly by Felix](https://www.curseforge.com/wow/addons/weekly-by-felix)** | Raid lockouts, weekly quests, gold and rested XP for all your alts in one table | Forever · Retail |
 | **[Ready Room by Felix](https://www.curseforge.com/wow/addons/ready-room-by-felix)** | Raid prep checklist, leader readiness board, role and raid-mark assignments, Onyxia tactics | Forever |
 | **[Tagline by Felix](https://www.curseforge.com/wow/addons/tagline-by-felix)** | A first-come queue for contested quest mobs with one-click group invites | Forever |
 | **[Field of Honor by Felix](https://www.curseforge.com/wow/addons/field-of-honor-by-felix)** | Honor, Rank Points and weekly cap, Season Journey with Legacy Points, battleground stats | Forever |
 | **[Greenhouse by Felix](https://www.curseforge.com/wow/addons/greenhouse-by-felix)** | Herb seeds on all characters, grow timers and crowd-sourced Seed Hybridizer ratios | Forever |
-| **[HotsNDots by Felix](https://www.curseforge.com/wow/addons/hotsndots)** | Only your own HoTs and DoTs on nameplates, timer bars and a row for buffs and debuffs on yourself | Retail · Forever |
-| **[Quest Tracker Hider by Felix](https://www.curseforge.com/wow/addons/quest-tracker-hider)** | Hides the Blizzard quest / objective tracker for a clean screen | Retail · Forever |
-| **[BagBarHider by Felix](https://www.curseforge.com/wow/addons/bagbarhider)** | Hides the bag bar next to the micro menu | Retail · Forever |
-| **[VolumeBar by Felix](https://www.curseforge.com/wow/addons/volumebar)** | A movable volume bar with one-click mute and mouse wheel | Retail · Forever |
-| **[Warbander by Felix](https://www.curseforge.com/wow/addons/warbander)** | Warband dashboard: Great Vault, keystones, gold and currencies of all characters | Retail |
+| **[HotsNDots by Felix](https://www.curseforge.com/wow/addons/hotsndots)** | Only your own HoTs and DoTs on nameplates and as timer bars, pandemic highlight, arena bars, a profile per spec | Retail · Forever |
+| **[Quest Tracker Hider by Felix](https://www.curseforge.com/wow/addons/quest-tracker-hider)** | Hides the Blizzard quest / objective tracker: always, only in combat, or everywhere except instances | Retail · Forever |
+| **[BagBarHider by Felix](https://www.curseforge.com/wow/addons/bagbarhider)** | Hides the bag bar next to the micro menu, or fades it in on mouseover | Retail · Forever |
+| **[VolumeBar by Felix](https://www.curseforge.com/wow/addons/volumebar)** | A movable volume bar with one-click mute, mouse wheel and channel sliders | Retail · Forever |
+| **[Warbander by Felix](https://www.curseforge.com/wow/addons/warbander)** | Warband dashboard: Great Vault, keystones, lockouts, gold and currencies of all characters, one-click currency transfer | Retail |
+| **[Treasure Map by Felix](https://www.curseforge.com/wow/addons/treasure-map-by-felix)** | Chests, crates and Blood of Heroes on your map: about 4,000 known spawns, waypoints, shared with your guild | Forever |
+| **[Pet Squad by Felix](https://www.curseforge.com/wow/addons/pet-squad-by-felix-rematch-alternative)** | Rematch alternative: pet battle teams, Rematch import with strategy notes, leveling queue, win/loss record | Retail |
+| **[Recipe Radar by Felix](https://www.curseforge.com/wow/addons/recipe-radar-by-felix-missing-recipes-where-to-get)** | The recipes your alts are still missing and where to get them | Retail |
+| **[Minimap Button Organizer by Felix](https://www.curseforge.com/wow/addons/minimap-button-organizer-by-felix)** | All minimap buttons in one window, in your order | Retail · Forever |
+| **[LFG Filter by Felix](https://www.curseforge.com/wow/addons/lfg-filter-by-felix)** | Hides service offers, "tank for unwanted" and gold sellers in the Group Finder and chat | Forever · Retail |
 
 ---
 
