@@ -74,11 +74,11 @@ Free on [CurseForge](https://www.curseforge.com/members/felix_helleckes/projects
 ### 🔧 Open-source contributions (AI-assisted with Claude Code)
 
 **39 merged pull requests** in repositories I don't own<br>
-<sub>+ 40 more in review · 7 issues reported</sub>
+<sub>+ 39 more in review · 7 issues reported</sub>
 
 | Repository | Merged | In review |
 |---|---:|---:|
-| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 37 | 33 |
+| [storytold/filmcraft](https://github.com/storytold/filmcraft) | 37 | 32 |
 | [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | 2 | 4 |
 | [chatty/chatty](https://github.com/chatty/chatty) | 0 | 3 |
 
@@ -90,7 +90,7 @@ Free on [CurseForge](https://www.curseforge.com/members/felix_helleckes/projects
 - [#2375: the NVENC SDR sample entry test expects the BT.709 colr since #2142](https://github.com/storytold/filmcraft/pull/2386) — storytold/filmcraft, 2026-10-31
 - [#2749: Export starts on Source In/Out when the sequence has In/Out marks](https://github.com/storytold/filmcraft/pull/2768) — storytold/filmcraft, 2026-10-31
 
-<sub>Counted daily from the GitHub search API by a GitHub Action · last change 2026-12-08</sub>
+<sub>Counted daily from the GitHub search API by a GitHub Action · last change 2026-12-13</sub>
 <!-- oss:end -->
 
 ---
